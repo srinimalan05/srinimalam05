@@ -5,7 +5,7 @@
 
 Hello! I’m N Srinimalan — A passionate Web Application Developerment with a strong foundation in building responsive and dynamic web applications. Recently Completed B.Tech in Computer Science and Engineering, I focus on creating user-friendly, scalable, and efficient applications using a blend of front-end and back-end technologies.
 
-## 👨‍💻 About Me
+
 - 🎓 B.Tech Computer Science and Engineering Graduate
 - 🌱 Interested in Full-Stack Web Development
 - 💻 Developing responsive and user-friendly websites
